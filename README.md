@@ -1,3 +1,7 @@
+![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhaozilong180/panda-post-kart-grand-prix/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhaozilong180/panda-post-kart-grand-prix/reward.svg)
+
 # Panda Post Kart Grand Prix 🐼📦🏁
 
 An original, fully offline kart racer with a Chengdu storybook flavor: you are
