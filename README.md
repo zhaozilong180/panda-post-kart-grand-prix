@@ -1,6 +1,6 @@
-![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
-![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhaozilong180/panda-post-kart-grand-prix/rank.svg)
-![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhaozilong180/panda-post-kart-grand-prix/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhaozilong180/panda-post-kart-grand-prix/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/zhaozilong180/panda-post-kart-grand-prix/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 # Panda Post Kart Grand Prix 🐼📦🏁
 
